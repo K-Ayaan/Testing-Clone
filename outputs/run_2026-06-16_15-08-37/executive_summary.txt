@@ -1,0 +1,32 @@
+GAME HEALTH SUMMARY
+============================================================
+
+Overall Health: 78.5/100
+
+TOP RISKS
+
+1. CRASHES
+   Severity: LOW
+   Business Impact: LOW
+   Team: Engine
+
+2. BUGS
+   Severity: LOW
+   Business Impact: LOW
+   Team: QA
+
+3. PERFORMANCE_FPS
+   Severity: LOW
+   Business Impact: LOW
+   Team: Engine
+
+4. COMMUNITY_TOXICITY
+   Severity: LOW
+   Business Impact: LOW
+   Team: Player Behavior
+
+RECOMMENDED FOCUS
+
+- CRASHES
+- BUGS
+- PERFORMANCE_FPS

@@ -1,0 +1,192 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: ANTI_CHEAT_CHEATERS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 3
+Impact Score: 104
+Helpful Votes: 32
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: MULTIPLAYER_FUN
+Severity: LOW
+Priority: P3
+Department: Design
+Team: Multiplayer
+Category: Engagement
+Mentions: 7
+Impact Score: 33
+Helpful Votes: 9
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Expand co-op features
+ - Improve social gameplay
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: HORROR_EXPERIENCE
+Severity: LOW
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Experience
+Mentions: 11
+Impact Score: 32
+Helpful Votes: 10
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Maintain horror atmosphere
+ - Monitor player immersion
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: REPLAYABILITY
+Severity: LOW
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Engagement
+Mentions: 3
+Impact Score: 15
+Helpful Votes: 5
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Expand long-term progression systems
+ - Analyze replayability drivers
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: PERFORMANCE_FPS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Engine
+Category: Performance
+Mentions: 1
+Impact Score: 15
+Helpful Votes: 5
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Profile rendering pipeline
+ - Investigate FPS bottlenecks
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: BUGS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: QA
+Category: Stability
+Mentions: 5
+Impact Score: 8
+Helpful Votes: 2
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Review bug reports
+ - Create bug-fix sprint
+------------------------------------------------------------
+
+TOP ISSUE #7
+Issue: IMMERSION
+Severity: LOW
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Experience
+Mentions: 4
+Impact Score: 2
+Helpful Votes: 0
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Preserve immersive gameplay elements
+ - Monitor atmosphere-related feedback
+------------------------------------------------------------
+
+TOP ISSUE #8
+Issue: SERVER_LATENCY
+Severity: LOW
+Priority: P1
+Department: Infrastructure
+Team: Servers
+Category: Infrastructure
+Mentions: 2
+Impact Score: 0
+Helpful Votes: 0
+Business Impact: LOW
+Top Language: nl
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #9
+Issue: SERVER_CONNECTIVITY
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Networking
+Category: Technical
+Mentions: 2
+Impact Score: 0
+Helpful Votes: 0
+Business Impact: LOW
+Top Language: nl
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Investigate server issues
+ - Monitor connection stability
+------------------------------------------------------------
+
+TOP ISSUE #10
+Issue: CONTENT_REQUESTS
+Severity: LOW
+Priority: P2
+Department: Design
+Team: Content
+Category: Content
+Mentions: 1
+Impact Score: 0
+Helpful Votes: 0
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Evaluate new map requests
+ - Review content roadmap
+------------------------------------------------------------

@@ -1,0 +1,114 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: BUGS
+Severity: LOW
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 11
+Impact Score: 5940
+Helpful Votes: 1831
+Business Impact: LOW
+Top Language: pt
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Review bug reports
+ - Create bug-fix sprint
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: ANTI_CHEAT_CHEATERS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 4
+Impact Score: 2269
+Helpful Votes: 608
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: SKIN_ECONOMY
+Severity: LOW
+Priority: P2
+Department: Monetization
+Team: Economy
+Category: Business
+Mentions: 5
+Impact Score: 1648
+Helpful Votes: 475
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: PERFORMANCE_FPS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Engine
+Category: Performance
+Mentions: 3
+Impact Score: 874
+Helpful Votes: 276
+Business Impact: LOW
+Top Language: zh-cn
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Profile rendering pipeline
+ - Investigate FPS bottlenecks
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: COMPETITIVE_INTEGRITY
+Severity: LOW
+Priority: P1
+Department: Design
+Team: Gameplay
+Category: Competitive
+Mentions: 1
+Impact Score: 287
+Helpful Votes: 94
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: COMMUNITY_TOXICITY
+Severity: LOW
+Priority: P2
+Department: Community
+Team: Player Behavior
+Category: Community
+Mentions: 1
+Impact Score: 261
+Helpful Votes: 83
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------

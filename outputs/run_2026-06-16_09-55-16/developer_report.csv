@@ -1,0 +1,12 @@
+issue_id,count,impact_score,helpful_count,severity,department,team,priority,category,top_language,top_player_segment,business_impact,signal_type
+GAMEPLAY_BALANCE,25,247,77,LOW,Design,Gameplay,P2,Design,ru,New Player,LOW,negative
+PERFORMANCE_FPS,18,188,58,LOW,Development,Engine,P1,Performance,ru,New Player,LOW,negative
+UI_UX,10,150,46,LOW,Unknown,Unknown,P3,Unknown,ru,New Player,LOW,negative
+SERVER_LATENCY,3,90,29,LOW,Infrastructure,Servers,P1,Infrastructure,ru,New Player,LOW,negative
+ANTI_CHEAT_VAC_VERIFICATION,1,90,29,LOW,Development,Anti-Cheat,P1,Technical,ru,New Player,LOW,negative
+BUGS,27,78,26,LOW,Development,QA,P1,Stability,ru,New Player,LOW,negative
+CONTENT_DROUGHT,6,36,12,LOW,LiveOps,Content,P2,Retention,zh-cn,New Player,LOW,negative
+COMMUNITY_TOXICITY,7,20,6,LOW,Community,Player Behavior,P2,Community,ru,New Player,LOW,negative
+CRASHES,11,6,2,LOW,Development,Engine,P1,Stability,ru,New Player,LOW,negative
+ANTI_CHEAT_CHEATERS,4,6,2,LOW,Development,Anti-Cheat,P1,Technical,zh-cn,New Player,LOW,negative
+MATCHMAKING,4,6,2,LOW,Unknown,Unknown,P3,Unknown,zh-tw,New Player,LOW,negative

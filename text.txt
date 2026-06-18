@@ -1,0 +1,25 @@
+steam_review_scraper/
+
+├── data/
+│
+├── src/
+│
+├── intelligence/
+│   ├── preprocessing.py
+│   ├── feature_engineering.py
+│   ├── topic_classifier.py
+│   ├── issue_detector.py
+│   ├── severity_scorer.py
+│   ├── positive_driver_detector.py
+│   └── report_generator.py
+│
+├── reports/
+│
+└── main.py
+
+
+intelligence/
+├── translator.py
+├── keyword_extractor.py
+├── issue_ontology.json
+├── issue_mapper.py

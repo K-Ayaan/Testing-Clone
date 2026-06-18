@@ -1,0 +1,37 @@
+GAME HEALTH SUMMARY
+============================================================
+
+Overall Health: 93.0/100
+
+TOP RISKS
+
+1. HORROR_EXPERIENCE
+   Severity: CRITICAL
+   Business Impact: EXTREME
+   Team: Gameplay
+
+2. MULTIPLAYER_FUN
+   Severity: CRITICAL
+   Business Impact: EXTREME
+   Team: Multiplayer
+
+3. AUDIO_IMMERSION
+   Severity: HIGH
+   Business Impact: HIGH
+   Team: Audio
+
+4. CONTENT_REQUESTS
+   Severity: HIGH
+   Business Impact: HIGH
+   Team: Content
+
+5. BUGS
+   Severity: HIGH
+   Business Impact: HIGH
+   Team: QA
+
+RECOMMENDED FOCUS
+
+- HORROR_EXPERIENCE
+- MULTIPLAYER_FUN
+- AUDIO_IMMERSION

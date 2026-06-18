@@ -1,0 +1,22 @@
+issue_id,count,impact_score,helpful_count,severity,department,team,priority,category,top_language,top_player_segment,business_impact,signal_type
+UI_UX_PROBLEMS,3,105,34,LOW,Design,UX,P2,Usability,en,New Player,LOW,negative
+MULTIPLAYER_CONNECTIVITY,2,96,31,LOW,Networking,Online Services,P1,Infrastructure,ru,New Player,LOW,negative
+GAMEPLAY_CLARITY,3,40,12,LOW,Design,Gameplay,P2,Design,en,New Player,LOW,negative
+MULTIPLAYER_FUN,7,33,9,LOW,Design,Multiplayer,P3,Engagement,en,New Player,LOW,positive
+HORROR_EXPERIENCE,11,32,10,LOW,Design,Gameplay,P3,Experience,en,New Player,LOW,positive
+VISUAL_QUALITY,4,31,9,LOW,Art,Graphics,P3,Visual,en,New Player,LOW,negative
+GHOST_AI,4,23,6,LOW,Development,Gameplay AI,P2,AI,en,New Player,LOW,negative
+GAME_MECHANICS,5,21,7,LOW,Design,Gameplay,P2,Mechanics,en,New Player,LOW,negative
+REPLAYABILITY,3,15,5,LOW,Design,Gameplay,P3,Engagement,en,New Player,LOW,positive
+OPTIMIZATION,3,15,5,LOW,Unknown,Unknown,P3,Unknown,ru,New Player,LOW,negative
+PERFORMANCE_FPS,1,15,5,LOW,Development,Engine,P1,Performance,en,New Player,LOW,negative
+GENERAL_QUALITY,9,12,4,LOW,Unknown,Unknown,P3,Unknown,ru,New Player,LOW,negative
+BUGS,5,8,2,LOW,Development,QA,P1,Stability,en,Casual Player,LOW,negative
+IMMERSION,4,2,0,LOW,Design,Gameplay,P3,Experience,en,Casual Player,LOW,positive
+COOP_FEATURES,3,0,0,LOW,Unknown,Unknown,P3,Unknown,en,Casual Player,LOW,negative
+TUTORIAL_ONBOARDING,2,0,0,LOW,Design,Player Experience,P2,Onboarding,en,New Player,LOW,negative
+SERVER_LATENCY,2,0,0,LOW,Infrastructure,Servers,P1,Infrastructure,nl,New Player,LOW,negative
+SERVER_CONNECTIVITY,2,0,0,LOW,Development,Networking,P1,Technical,nl,New Player,LOW,negative
+CONTENT_REQUESTS,1,0,0,LOW,Design,Content,P2,Content,en,Casual Player,LOW,neutral
+AUDIO_IMMERSION,1,0,0,LOW,Design,Audio,P3,Experience,en,Casual Player,LOW,positive
+CRASHES,1,0,0,LOW,Development,Engine,P1,Stability,en,New Player,LOW,negative

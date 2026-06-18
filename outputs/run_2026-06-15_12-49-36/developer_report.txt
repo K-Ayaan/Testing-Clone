@@ -1,0 +1,187 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: ANTI_CHEAT_CHEATERS
+Severity: CRITICAL
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 105
+Impact Score: 176872
+Helpful Votes: 52797
+Business Impact: EXTREME
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: SKIN_ECONOMY
+Severity: CRITICAL
+Priority: P2
+Department: Monetization
+Team: Economy
+Category: Business
+Mentions: 80
+Impact Score: 147976
+Helpful Votes: 43605
+Business Impact: EXTREME
+Top Language: zh-cn
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: COMPETITIVE_INTEGRITY
+Severity: CRITICAL
+Priority: P1
+Department: Design
+Team: Gameplay
+Category: Competitive
+Mentions: 45
+Impact Score: 82996
+Helpful Votes: 24859
+Business Impact: HIGH
+Top Language: zh-cn
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: MATCHMAKING_RANK_BALANCE
+Severity: CRITICAL
+Priority: P1
+Department: LiveOps
+Team: Matchmaking
+Category: Competitive
+Mentions: 34
+Impact Score: 71372
+Helpful Votes: 21369
+Business Impact: HIGH
+Top Language: zh-cn
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: ANTI_CHEAT_VAC_VERIFICATION
+Severity: HIGH
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 19
+Impact Score: 30514
+Helpful Votes: 9250
+Business Impact: MEDIUM
+Top Language: ru
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Investigate VAC failures
+ - Improve anti-cheat reliability
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: PERFORMANCE_FPS
+Severity: MEDIUM
+Priority: P1
+Department: Development
+Team: Engine
+Category: Performance
+Mentions: 18
+Impact Score: 21866
+Helpful Votes: 6688
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Profile rendering pipeline
+ - Investigate FPS bottlenecks
+------------------------------------------------------------
+
+TOP ISSUE #7
+Issue: CRASHES
+Severity: MEDIUM
+Priority: P1
+Department: Development
+Team: Engine
+Category: Stability
+Mentions: 9
+Impact Score: 20303
+Helpful Votes: 5614
+Business Impact: MEDIUM
+Top Language: zh-cn
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Analyze crash logs
+ - Prioritize stability fixes
+------------------------------------------------------------
+
+TOP ISSUE #8
+Issue: GAMEPLAY_BALANCE
+Severity: MEDIUM
+Priority: P2
+Department: Design
+Team: Gameplay
+Category: Design
+Mentions: 8
+Impact Score: 15211
+Helpful Votes: 4740
+Business Impact: MEDIUM
+Top Language: zh-cn
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #9
+Issue: COMMUNITY_TOXICITY
+Severity: MEDIUM
+Priority: P2
+Department: Community
+Team: Player Behavior
+Category: Community
+Mentions: 10
+Impact Score: 14247
+Helpful Votes: 4103
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #10
+Issue: MATCHMAKING_REGIONAL
+Severity: MEDIUM
+Priority: P2
+Department: LiveOps
+Team: Matchmaking
+Category: Competitive
+Mentions: 6
+Impact Score: 13673
+Helpful Votes: 4024
+Business Impact: MEDIUM
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------

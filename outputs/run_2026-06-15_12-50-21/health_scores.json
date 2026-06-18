@@ -1,0 +1,8 @@
+{
+    "anti_cheat_health": 50,
+    "matchmaking_health": 60,
+    "performance_health": 80,
+    "community_health": 90,
+    "economy_health": 70,
+    "overall_health": 70.0
+}

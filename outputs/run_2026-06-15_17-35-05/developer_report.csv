@@ -1,0 +1,14 @@
+issue_id,count,impact_score,helpful_count,severity,department,team,priority,category,top_language,top_player_segment,business_impact
+MULTIPLAYER_FUN,96,48536,14742,HIGH,Design,Multiplayer,P3,Engagement,en,Casual Player,HIGH
+CONTENT_REQUESTS,44,20731,6666,MEDIUM,Design,Content,P2,Content,en,Casual Player,MEDIUM
+BUGS,30,10611,3437,MEDIUM,Unknown,Unknown,P3,Unknown,en,Core Player,MEDIUM
+SERVER_LATENCY,13,6172,2007,LOW,Infrastructure,Servers,P1,Infrastructure,en,Casual Player,LOW
+SERVER_CONNECTIVITY,10,5566,1786,LOW,Development,Networking,P1,Technical,en,Casual Player,LOW
+MATCHMAKING_RANK_BALANCE,5,2757,904,LOW,LiveOps,Matchmaking,P1,Competitive,en,Core Player,LOW
+ANTI_CHEAT_CHEATERS,6,2135,681,LOW,Development,Anti-Cheat,P1,Technical,ru,Casual Player,LOW
+CRASHES,4,1173,365,LOW,Development,Engine,P1,Stability,en,Core Player,LOW
+SKIN_ECONOMY,2,777,251,LOW,Monetization,Economy,P2,Business,fr,Casual Player,LOW
+COMMUNITY_TOXICITY,2,572,157,LOW,Community,Player Behavior,P2,Community,en,Veteran,LOW
+PERFORMANCE_FPS,4,551,168,LOW,Development,Engine,P1,Performance,ko,Casual Player,LOW
+CONTENT_UPDATES,1,408,131,LOW,Unknown,Unknown,P3,Unknown,en,Veteran,LOW
+COMPETITIVE_INTEGRITY,1,163,43,LOW,Design,Gameplay,P1,Competitive,zh-cn,Casual Player,LOW

@@ -1,0 +1,37 @@
+GAME HEALTH SUMMARY
+============================================================
+
+Overall Health: 98.0/100
+
+TOP RISKS
+
+1. UI_UX_PROBLEMS
+   Severity: LOW
+   Business Impact: LOW
+   Team: UX
+
+2. MULTIPLAYER_CONNECTIVITY
+   Severity: LOW
+   Business Impact: LOW
+   Team: Online Services
+
+3. GAMEPLAY_CLARITY
+   Severity: LOW
+   Business Impact: LOW
+   Team: Gameplay
+
+4. MULTIPLAYER_FUN
+   Severity: LOW
+   Business Impact: LOW
+   Team: Multiplayer
+
+5. HORROR_EXPERIENCE
+   Severity: LOW
+   Business Impact: LOW
+   Team: Gameplay
+
+RECOMMENDED FOCUS
+
+- UI_UX_PROBLEMS
+- MULTIPLAYER_CONNECTIVITY
+- GAMEPLAY_CLARITY

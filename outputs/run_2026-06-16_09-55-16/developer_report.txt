@@ -1,0 +1,188 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: GAMEPLAY_BALANCE
+Severity: LOW
+Priority: P2
+Department: Design
+Team: Gameplay
+Category: Design
+Mentions: 25
+Impact Score: 247
+Helpful Votes: 77
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: PERFORMANCE_FPS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Engine
+Category: Performance
+Mentions: 18
+Impact Score: 188
+Helpful Votes: 58
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Profile rendering pipeline
+ - Investigate FPS bottlenecks
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: UI_UX
+Severity: LOW
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 10
+Impact Score: 150
+Helpful Votes: 46
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: SERVER_LATENCY
+Severity: LOW
+Priority: P1
+Department: Infrastructure
+Team: Servers
+Category: Infrastructure
+Mentions: 3
+Impact Score: 90
+Helpful Votes: 29
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: ANTI_CHEAT_VAC_VERIFICATION
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 1
+Impact Score: 90
+Helpful Votes: 29
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Investigate VAC failures
+ - Improve anti-cheat reliability
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: BUGS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: QA
+Category: Stability
+Mentions: 27
+Impact Score: 78
+Helpful Votes: 26
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Review bug reports
+ - Create bug-fix sprint
+------------------------------------------------------------
+
+TOP ISSUE #7
+Issue: CONTENT_DROUGHT
+Severity: LOW
+Priority: P2
+Department: LiveOps
+Team: Content
+Category: Retention
+Mentions: 6
+Impact Score: 36
+Helpful Votes: 12
+Business Impact: LOW
+Top Language: zh-cn
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #8
+Issue: COMMUNITY_TOXICITY
+Severity: LOW
+Priority: P2
+Department: Community
+Team: Player Behavior
+Category: Community
+Mentions: 7
+Impact Score: 20
+Helpful Votes: 6
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #9
+Issue: CRASHES
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Engine
+Category: Stability
+Mentions: 11
+Impact Score: 6
+Helpful Votes: 2
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Analyze crash logs
+ - Prioritize stability fixes
+------------------------------------------------------------
+
+TOP ISSUE #10
+Issue: ANTI_CHEAT_CHEATERS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 4
+Impact Score: 6
+Helpful Votes: 2
+Business Impact: LOW
+Top Language: zh-cn
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------

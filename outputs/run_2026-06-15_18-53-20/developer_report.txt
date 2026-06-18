@@ -1,0 +1,186 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: UI_UX_PROBLEMS
+Severity: LOW
+Priority: P2
+Department: Design
+Team: UX
+Category: Usability
+Mentions: 3
+Impact Score: 105
+Helpful Votes: 34
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: ANTI_CHEAT_CHEATERS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 3
+Impact Score: 104
+Helpful Votes: 32
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: MULTIPLAYER_CONNECTIVITY
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Networking
+Category: Technical
+Mentions: 2
+Impact Score: 96
+Helpful Votes: 31
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: LOCALIZATION
+Severity: LOW
+Priority: P3
+Department: Production
+Team: Localization
+Category: Content
+Mentions: 1
+Impact Score: 42
+Helpful Votes: 12
+Business Impact: LOW
+Top Language: zh-cn
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: GAMEPLAY_CLARITY
+Severity: LOW
+Priority: P2
+Department: Design
+Team: Gameplay
+Category: Design
+Mentions: 3
+Impact Score: 40
+Helpful Votes: 12
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: MULTIPLAYER_FUN
+Severity: LOW
+Priority: P3
+Department: Design
+Team: Multiplayer
+Category: Engagement
+Mentions: 7
+Impact Score: 33
+Helpful Votes: 9
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Expand co-op features
+ - Improve social gameplay
+------------------------------------------------------------
+
+TOP ISSUE #7
+Issue: HORROR_EXPERIENCE
+Severity: LOW
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Experience
+Mentions: 11
+Impact Score: 32
+Helpful Votes: 10
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Maintain horror atmosphere
+ - Monitor player immersion
+------------------------------------------------------------
+
+TOP ISSUE #8
+Issue: VISUAL_QUALITY
+Severity: LOW
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 4
+Impact Score: 31
+Helpful Votes: 9
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #9
+Issue: GHOST_AI
+Severity: LOW
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 4
+Impact Score: 23
+Helpful Votes: 6
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #10
+Issue: GAME_MECHANICS
+Severity: LOW
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 5
+Impact Score: 21
+Helpful Votes: 7
+Business Impact: LOW
+Top Language: en
+Top Player Segment: New Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------

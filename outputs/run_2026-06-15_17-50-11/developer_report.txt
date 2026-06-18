@@ -1,0 +1,190 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: HORROR_EXPERIENCE
+Severity: CRITICAL
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Experience
+Mentions: 86
+Impact Score: 126985
+Helpful Votes: 35991
+Business Impact: EXTREME
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Maintain horror atmosphere
+ - Monitor player immersion
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: MULTIPLAYER_FUN
+Severity: CRITICAL
+Priority: P3
+Department: Design
+Team: Multiplayer
+Category: Engagement
+Mentions: 74
+Impact Score: 102839
+Helpful Votes: 29768
+Business Impact: EXTREME
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Expand co-op features
+ - Improve social gameplay
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: CONTENT_REQUESTS
+Severity: HIGH
+Priority: P2
+Department: Design
+Team: Content
+Category: Content
+Mentions: 38
+Impact Score: 47435
+Helpful Votes: 15093
+Business Impact: HIGH
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Evaluate new map requests
+ - Review content roadmap
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: BUGS
+Severity: HIGH
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 34
+Impact Score: 42468
+Helpful Votes: 13520
+Business Impact: HIGH
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Review bug reports
+ - Create bug-fix sprint
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: ANTI_CHEAT_CHEATERS
+Severity: HIGH
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 29
+Impact Score: 33513
+Helpful Votes: 9942
+Business Impact: HIGH
+Top Language: ru
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: SKIN_ECONOMY
+Severity: LOW
+Priority: P2
+Department: Monetization
+Team: Economy
+Category: Business
+Mentions: 7
+Impact Score: 9243
+Helpful Votes: 3037
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #7
+Issue: SERVER_CONNECTIVITY
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Networking
+Category: Technical
+Mentions: 3
+Impact Score: 4637
+Helpful Votes: 1531
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Investigate server issues
+ - Monitor connection stability
+------------------------------------------------------------
+
+TOP ISSUE #8
+Issue: CRASHES
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Engine
+Category: Stability
+Mentions: 2
+Impact Score: 2542
+Helpful Votes: 835
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Analyze crash logs
+ - Prioritize stability fixes
+------------------------------------------------------------
+
+TOP ISSUE #9
+Issue: SERVER_LATENCY
+Severity: LOW
+Priority: P1
+Department: Infrastructure
+Team: Servers
+Category: Infrastructure
+Mentions: 2
+Impact Score: 2448
+Helpful Votes: 807
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #10
+Issue: CONTENT_UPDATES
+Severity: LOW
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 1
+Impact Score: 1710
+Helpful Votes: 567
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------

@@ -1,0 +1,15 @@
+issue_id,count,impact_score,helpful_count,severity,department,team,priority,category,top_language,top_player_segment,business_impact,signal_type
+HORROR_EXPERIENCE,86,126985,35991,CRITICAL,Design,Gameplay,P3,Experience,en,Veteran,EXTREME,positive
+MULTIPLAYER_FUN,74,102839,29768,CRITICAL,Design,Multiplayer,P3,Engagement,en,Veteran,EXTREME,positive
+AUDIO_IMMERSION,38,55806,17304,HIGH,Design,Audio,P3,Experience,en,Veteran,HIGH,positive
+CONTENT_REQUESTS,38,47435,15093,HIGH,Design,Content,P2,Content,en,Veteran,HIGH,neutral
+BUGS,34,42468,13520,HIGH,Development,QA,P1,Stability,en,Veteran,HIGH,negative
+IMMERSION,23,34522,11257,HIGH,Design,Gameplay,P3,Experience,en,Veteran,HIGH,positive
+ANTI_CHEAT_CHEATERS,29,33513,9942,HIGH,Development,Anti-Cheat,P1,Technical,ru,Veteran,HIGH,negative
+REPLAYABILITY,15,19955,5772,MEDIUM,Design,Gameplay,P3,Engagement,en,Veteran,MEDIUM,positive
+SKIN_ECONOMY,7,9243,3037,LOW,Monetization,Economy,P2,Business,en,Core Player,LOW,negative
+SERVER_CONNECTIVITY,3,4637,1531,LOW,Development,Networking,P1,Technical,en,Veteran,LOW,negative
+CRASHES,2,2542,835,LOW,Development,Engine,P1,Stability,en,Core Player,LOW,negative
+SERVER_LATENCY,2,2448,807,LOW,Infrastructure,Servers,P1,Infrastructure,en,Veteran,LOW,negative
+CONTENT_UPDATES,1,1710,567,LOW,Unknown,Unknown,P3,Unknown,en,Core Player,LOW,negative
+PERFORMANCE_FPS,1,529,173,LOW,Development,Engine,P1,Performance,zh-cn,Veteran,LOW,negative

@@ -1,0 +1,64 @@
+
+============================================================
+
+ISSUE: BUGS
+
+
+Evidence #1
+Impact: 31
+Helpful: 9
+Feels very much like a school project. You just walk around the mansion with very little to do looking for random objects. It's fun to laugh at with a friend for an hour or so but then you just run out of things to do. Some of the things you can expect to find in this game are: -Random blue lighting (but only for me) -Books that momentarily warp you out of existence -Random low-poly toilet jumpscare -Spooky ~booooooo~ sounds -Barely working settings and very bad aliasing -The woman becomes bald
+
+----------------------------------------
+
+Evidence #2
+Impact: 9
+Helpful: 3
+The person I played with and I are probably the only people to have beaten this game. You are given ghost hunting tools used to hunt down an altar and they are useless because the altar is a huge glowing red pentagram.  Once you find the altar you will wander around the mansion looking for tiny items which you bring back to the altar in a specific order, do all 5 and you win and are rewarded with a lazy win screen. The ghost in our playthroughs spawned inside a sofa twice when she didn't the ide
+
+----------------------------------------
+
+Evidence #3
+Impact: 6
+Helpful: 2
+This game delivers endless entertainment—not through its mechanics or game-play , but through its hilariously unexpected bugs.
+
+----------------------------------------
+
+============================================================
+
+ISSUE: CRASHES
+
+
+Evidence #1
+Impact: 31
+Helpful: 9
+Feels very much like a school project. You just walk around the mansion with very little to do looking for random objects. It's fun to laugh at with a friend for an hour or so but then you just run out of things to do. Some of the things you can expect to find in this game are: -Random blue lighting (but only for me) -Books that momentarily warp you out of existence -Random low-poly toilet jumpscare -Spooky ~booooooo~ sounds -Barely working settings and very bad aliasing -The woman becomes bald
+
+----------------------------------------
+
+Evidence #2
+Impact: 15
+Helpful: 5
+Biggest Piece of ♥♥♥♥♥♥♥ ever made. -> Died as soon as I spawned in my first playthrough. -> Tried to pick the gadgets ,  died again. -> Constant High Temperature on GPU (♥♥♥♥ af optimization) -> Game so dark like company's vision. You can't adjust brightness. -> Crouch is slow af. -> Game just starts, there is no grace-time. -> Was trying to detect ghost with emf , it was right in front of me and did not give any readings whatsoever. If your devs get paid for making this crap then you should re
+
+----------------------------------------
+
+Evidence #3
+Impact: 6
+Helpful: 2
+一坨屎 很烂 进去卡的飞起
+
+----------------------------------------
+
+============================================================
+
+ISSUE: PERFORMANCE_FPS
+
+
+Evidence #1
+Impact: 15
+Helpful: 5
+Biggest Piece of ♥♥♥♥♥♥♥ ever made. -> Died as soon as I spawned in my first playthrough. -> Tried to pick the gadgets ,  died again. -> Constant High Temperature on GPU (♥♥♥♥ af optimization) -> Game so dark like company's vision. You can't adjust brightness. -> Crouch is slow af. -> Game just starts, there is no grace-time. -> Was trying to detect ghost with emf , it was right in front of me and did not give any readings whatsoever. If your devs get paid for making this crap then you should re
+
+----------------------------------------

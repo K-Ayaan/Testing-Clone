@@ -1,0 +1,5 @@
+issue_id,count,impact_score,helpful_count,severity,department,team,priority,category,top_language,top_player_segment,business_impact,signal_type
+CRASHES,18,64,20,LOW,Development,Engine,P1,Stability,en,New Player,LOW,negative
+BUGS,26,62,18,LOW,Development,QA,P1,Stability,en,New Player,LOW,negative
+PERFORMANCE_FPS,8,15,5,LOW,Development,Engine,P1,Performance,en,New Player,LOW,negative
+COMMUNITY_TOXICITY,3,0,0,LOW,Community,Player Behavior,P2,Community,ru,New Player,LOW,negative

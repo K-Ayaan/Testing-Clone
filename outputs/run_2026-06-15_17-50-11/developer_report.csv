@@ -1,0 +1,12 @@
+issue_id,count,impact_score,helpful_count,severity,department,team,priority,category,top_language,top_player_segment,business_impact
+HORROR_EXPERIENCE,86,126985,35991,CRITICAL,Design,Gameplay,P3,Experience,en,Veteran,EXTREME
+MULTIPLAYER_FUN,74,102839,29768,CRITICAL,Design,Multiplayer,P3,Engagement,en,Veteran,EXTREME
+CONTENT_REQUESTS,38,47435,15093,HIGH,Design,Content,P2,Content,en,Veteran,HIGH
+BUGS,34,42468,13520,HIGH,Unknown,Unknown,P3,Unknown,en,Veteran,HIGH
+ANTI_CHEAT_CHEATERS,29,33513,9942,HIGH,Development,Anti-Cheat,P1,Technical,ru,Veteran,HIGH
+SKIN_ECONOMY,7,9243,3037,LOW,Monetization,Economy,P2,Business,en,Core Player,LOW
+SERVER_CONNECTIVITY,3,4637,1531,LOW,Development,Networking,P1,Technical,en,Veteran,LOW
+CRASHES,2,2542,835,LOW,Development,Engine,P1,Stability,en,Core Player,LOW
+SERVER_LATENCY,2,2448,807,LOW,Infrastructure,Servers,P1,Infrastructure,en,Veteran,LOW
+CONTENT_UPDATES,1,1710,567,LOW,Unknown,Unknown,P3,Unknown,en,Core Player,LOW
+PERFORMANCE_FPS,1,529,173,LOW,Development,Engine,P1,Performance,zh-cn,Veteran,LOW

@@ -1,0 +1,7 @@
+issue_id,count,impact_score,helpful_count,severity,department,team,priority,category,top_language,top_player_segment,business_impact
+BUGS,11,5940,1831,LOW,Unknown,Unknown,P3,Unknown,pt,Casual Player,LOW
+ANTI_CHEAT_CHEATERS,4,2269,608,LOW,Development,Anti-Cheat,P1,Technical,ru,New Player,LOW
+SKIN_ECONOMY,5,1648,475,LOW,Monetization,Economy,P2,Business,en,Core Player,LOW
+PERFORMANCE_FPS,3,874,276,LOW,Development,Engine,P1,Performance,zh-cn,Casual Player,LOW
+COMPETITIVE_INTEGRITY,1,287,94,LOW,Design,Gameplay,P1,Competitive,en,Core Player,LOW
+COMMUNITY_TOXICITY,1,261,83,LOW,Community,Player Behavior,P2,Community,en,Casual Player,LOW

@@ -1,0 +1,192 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: HORROR_EXPERIENCE
+Severity: CRITICAL
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Experience
+Mentions: 86
+Impact Score: 126985
+Helpful Votes: 35991
+Business Impact: EXTREME
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Maintain horror atmosphere
+ - Monitor player immersion
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: MULTIPLAYER_FUN
+Severity: CRITICAL
+Priority: P3
+Department: Design
+Team: Multiplayer
+Category: Engagement
+Mentions: 74
+Impact Score: 102839
+Helpful Votes: 29768
+Business Impact: EXTREME
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Expand co-op features
+ - Improve social gameplay
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: AUDIO_IMMERSION
+Severity: HIGH
+Priority: P3
+Department: Design
+Team: Audio
+Category: Experience
+Mentions: 38
+Impact Score: 55806
+Helpful Votes: 17304
+Business Impact: HIGH
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Maintain high-quality audio design
+ - Monitor audio-related feedback
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: CONTENT_REQUESTS
+Severity: HIGH
+Priority: P2
+Department: Design
+Team: Content
+Category: Content
+Mentions: 38
+Impact Score: 47435
+Helpful Votes: 15093
+Business Impact: HIGH
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Evaluate new map requests
+ - Review content roadmap
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: BUGS
+Severity: HIGH
+Priority: P1
+Department: Development
+Team: QA
+Category: Stability
+Mentions: 34
+Impact Score: 42468
+Helpful Votes: 13520
+Business Impact: HIGH
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Review bug reports
+ - Create bug-fix sprint
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: IMMERSION
+Severity: HIGH
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Experience
+Mentions: 23
+Impact Score: 34522
+Helpful Votes: 11257
+Business Impact: HIGH
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Preserve immersive gameplay elements
+ - Monitor atmosphere-related feedback
+------------------------------------------------------------
+
+TOP ISSUE #7
+Issue: ANTI_CHEAT_CHEATERS
+Severity: HIGH
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 29
+Impact Score: 33513
+Helpful Votes: 9942
+Business Impact: HIGH
+Top Language: ru
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------
+
+TOP ISSUE #8
+Issue: REPLAYABILITY
+Severity: MEDIUM
+Priority: P3
+Department: Design
+Team: Gameplay
+Category: Engagement
+Mentions: 15
+Impact Score: 19955
+Helpful Votes: 5772
+Business Impact: MEDIUM
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Expand long-term progression systems
+ - Analyze replayability drivers
+------------------------------------------------------------
+
+TOP ISSUE #9
+Issue: SKIN_ECONOMY
+Severity: LOW
+Priority: P2
+Department: Monetization
+Team: Economy
+Category: Business
+Mentions: 7
+Impact Score: 9243
+Helpful Votes: 3037
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #10
+Issue: SERVER_CONNECTIVITY
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Networking
+Category: Technical
+Mentions: 3
+Impact Score: 4637
+Helpful Votes: 1531
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Investigate server issues
+ - Monitor connection stability
+------------------------------------------------------------

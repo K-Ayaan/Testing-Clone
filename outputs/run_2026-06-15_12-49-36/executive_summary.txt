@@ -1,0 +1,37 @@
+GAME HEALTH SUMMARY
+============================================================
+
+Overall Health: 70.0/100
+
+TOP RISKS
+
+1. ANTI_CHEAT_CHEATERS
+   Severity: CRITICAL
+   Business Impact: EXTREME
+   Team: Anti-Cheat
+
+2. SKIN_ECONOMY
+   Severity: CRITICAL
+   Business Impact: EXTREME
+   Team: Economy
+
+3. COMPETITIVE_INTEGRITY
+   Severity: CRITICAL
+   Business Impact: HIGH
+   Team: Gameplay
+
+4. MATCHMAKING_RANK_BALANCE
+   Severity: CRITICAL
+   Business Impact: HIGH
+   Team: Matchmaking
+
+5. ANTI_CHEAT_VAC_VERIFICATION
+   Severity: HIGH
+   Business Impact: MEDIUM
+   Team: Anti-Cheat
+
+RECOMMENDED FOCUS
+
+- ANTI_CHEAT_CHEATERS
+- SKIN_ECONOMY
+- COMPETITIVE_INTEGRITY

@@ -1,0 +1,189 @@
+GAME INTELLIGENCE REPORT
+============================================================
+
+TOP ISSUE #1
+Issue: MULTIPLAYER_FUN
+Severity: HIGH
+Priority: P3
+Department: Design
+Team: Multiplayer
+Category: Engagement
+Mentions: 96
+Impact Score: 48536
+Helpful Votes: 14742
+Business Impact: HIGH
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Expand co-op features
+ - Improve social gameplay
+------------------------------------------------------------
+
+TOP ISSUE #2
+Issue: CONTENT_REQUESTS
+Severity: MEDIUM
+Priority: P2
+Department: Design
+Team: Content
+Category: Content
+Mentions: 44
+Impact Score: 20731
+Helpful Votes: 6666
+Business Impact: MEDIUM
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Evaluate new map requests
+ - Review content roadmap
+------------------------------------------------------------
+
+TOP ISSUE #3
+Issue: BUGS
+Severity: MEDIUM
+Priority: P3
+Department: Unknown
+Team: Unknown
+Category: Unknown
+Mentions: 30
+Impact Score: 10611
+Helpful Votes: 3437
+Business Impact: MEDIUM
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Review bug reports
+ - Create bug-fix sprint
+------------------------------------------------------------
+
+TOP ISSUE #4
+Issue: SERVER_LATENCY
+Severity: LOW
+Priority: P1
+Department: Infrastructure
+Team: Servers
+Category: Infrastructure
+Mentions: 13
+Impact Score: 6172
+Helpful Votes: 2007
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #5
+Issue: SERVER_CONNECTIVITY
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Networking
+Category: Technical
+Mentions: 10
+Impact Score: 5566
+Helpful Votes: 1786
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Investigate server issues
+ - Monitor connection stability
+------------------------------------------------------------
+
+TOP ISSUE #6
+Issue: MATCHMAKING_RANK_BALANCE
+Severity: LOW
+Priority: P1
+Department: LiveOps
+Team: Matchmaking
+Category: Competitive
+Mentions: 5
+Impact Score: 2757
+Helpful Votes: 904
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #7
+Issue: ANTI_CHEAT_CHEATERS
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Anti-Cheat
+Category: Technical
+Mentions: 6
+Impact Score: 2135
+Helpful Votes: 681
+Business Impact: LOW
+Top Language: ru
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Improve anti-cheat detection
+ - Increase ban frequency
+ - Review top cheating reports
+------------------------------------------------------------
+
+TOP ISSUE #8
+Issue: CRASHES
+Severity: LOW
+Priority: P1
+Department: Development
+Team: Engine
+Category: Stability
+Mentions: 4
+Impact Score: 1173
+Helpful Votes: 365
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Core Player
+
+Recommended Actions:
+ - Analyze crash logs
+ - Prioritize stability fixes
+------------------------------------------------------------
+
+TOP ISSUE #9
+Issue: SKIN_ECONOMY
+Severity: LOW
+Priority: P2
+Department: Monetization
+Team: Economy
+Category: Business
+Mentions: 2
+Impact Score: 777
+Helpful Votes: 251
+Business Impact: LOW
+Top Language: fr
+Top Player Segment: Casual Player
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------
+
+TOP ISSUE #10
+Issue: COMMUNITY_TOXICITY
+Severity: LOW
+Priority: P2
+Department: Community
+Team: Player Behavior
+Category: Community
+Mentions: 2
+Impact Score: 572
+Helpful Votes: 157
+Business Impact: LOW
+Top Language: en
+Top Player Segment: Veteran
+
+Recommended Actions:
+ - Manual investigation required
+------------------------------------------------------------

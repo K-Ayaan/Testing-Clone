@@ -1,0 +1,37 @@
+GAME HEALTH SUMMARY
+============================================================
+
+Overall Health: 96.0/100
+
+TOP RISKS
+
+1. MULTIPLAYER_FUN
+   Severity: LOW
+   Business Impact: LOW
+   Team: Multiplayer
+
+2. HORROR_EXPERIENCE
+   Severity: LOW
+   Business Impact: LOW
+   Team: Gameplay
+
+3. BUGS
+   Severity: LOW
+   Business Impact: LOW
+   Team: Unknown
+
+4. CONTENT_REQUESTS
+   Severity: LOW
+   Business Impact: LOW
+   Team: Content
+
+5. ANTI_CHEAT_CHEATERS
+   Severity: LOW
+   Business Impact: LOW
+   Team: Anti-Cheat
+
+RECOMMENDED FOCUS
+
+- MULTIPLAYER_FUN
+- HORROR_EXPERIENCE
+- BUGS

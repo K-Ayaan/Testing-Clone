@@ -1,0 +1,37 @@
+GAME HEALTH SUMMARY
+============================================================
+
+Overall Health: 94.0/100
+
+TOP RISKS
+
+1. MULTIPLAYER_FUN
+   Severity: HIGH
+   Business Impact: HIGH
+   Team: Multiplayer
+
+2. CONTENT_REQUESTS
+   Severity: MEDIUM
+   Business Impact: MEDIUM
+   Team: Content
+
+3. BUGS
+   Severity: MEDIUM
+   Business Impact: MEDIUM
+   Team: Unknown
+
+4. SERVER_LATENCY
+   Severity: LOW
+   Business Impact: LOW
+   Team: Servers
+
+5. SERVER_CONNECTIVITY
+   Severity: LOW
+   Business Impact: LOW
+   Team: Networking
+
+RECOMMENDED FOCUS
+
+- MULTIPLAYER_FUN
+- CONTENT_REQUESTS
+- BUGS
